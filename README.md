@@ -40,6 +40,12 @@ cthemoyolo mask2yolo \
 cthemoyolo inspect --dir /path/to/data/label
 ```
 
+## Associated Publication
+
+This workflow was used in the following peer-reviewed study:
+
+- **A Deep Learning-Based Automatic Segmentation and 3D Visualization Technique for Intracranial Hemorrhage Detection Using Computed Tomography Images**, *Diagnostics* 13(15), 2537 (2023) — [MDPI Article](https://www.mdpi.com/2075-4418/13/15/2537)
+
 ## License
 
 MIT License — free to use, modify, and redistribute. See [LICENSE](LICENSE).
