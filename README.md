@@ -40,11 +40,24 @@ cthemoyolo mask2yolo \
 cthemoyolo inspect --dir /path/to/data/label
 ```
 
-## Associated Publication
+## Citation & Associated Publication
 
-This workflow was used in the following peer-reviewed study:
+This workflow was used in the following peer-reviewed study. If you use this repository in your research, please cite:
 
-- **A Deep Learning-Based Automatic Segmentation and 3D Visualization Technique for Intracranial Hemorrhage Detection Using Computed Tomography Images**, *Diagnostics* 13(15), 2537 (2023) — [MDPI Article](https://www.mdpi.com/2075-4418/13/15/2537)
+> Khan, M. M., Chowdhury, M. E. H., Arefin, A. S. M. S., Podder, K. K., **Hossain, M. S. A.**, Alqahtani, A., Murugappan, M., Khandakar, A., Mushtak, A., & Nahiduzzaman, M. (2023). A Deep Learning-Based Automatic Segmentation and 3D Visualization Technique for Intracranial Hemorrhage Detection Using Computed Tomography Images. *Diagnostics*, 13(15), 2537. https://doi.org/10.3390/diagnostics13152537 ([MDPI](https://www.mdpi.com/2075-4418/13/15/2537))
+
+```bibtex
+@article{khan2023ich,
+  author  = {Khan, Muntakim Mahmud and Chowdhury, Muhammad E. H. and Arefin, A. S. M. Shamsul and Podder, Kanchon Kanti and Hossain, Md. Sakib Abrar and Alqahtani, Abdulrahman and Murugappan, M. and Khandakar, Amith and Mushtak, Adam and Nahiduzzaman, Md.},
+  title   = {A Deep Learning-Based Automatic Segmentation and 3D Visualization Technique for Intracranial Hemorrhage Detection Using Computed Tomography Images},
+  journal = {Diagnostics},
+  year    = {2023},
+  volume  = {13},
+  number  = {15},
+  pages   = {2537},
+  doi     = {10.3390/diagnostics13152537}
+}
+```
 
 ## License
 
